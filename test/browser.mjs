@@ -15,7 +15,7 @@ const open = async (path, { w = 390, h = 844, dark = false, js = true, before } 
   if (before) await before(p); await p.goto(HOST + path, { waitUntil: "load" }); await wait(150); p.done = () => c.close(); return p;
 };
 const ready = site.lessons.find((L) => L.ready), soon = site.lessons.find((L) => !L.ready), long = site.lessons.reduce((a, b) => b.duration > a.duration ? b : a);
-const kinds = ["/", "/library/", "/help/", "/about/", "/404.html", "/offline/", site.books[0].path, site.books.at(-1).chapters[0].path, ready.path, soon.path];
+const kinds = ["/", "/library/", "/help/", "/about/", "/copyright/", "/404.html", "/offline/", site.books[0].path, site.books.at(-1).chapters[0].path, ready.path, soon.path];
 const group = async (name, fn) => { if (!only || only === name) await fn(); };
 
 await group("layout", async () => {

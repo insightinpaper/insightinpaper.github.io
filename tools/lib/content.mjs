@@ -55,7 +55,7 @@ export function loadSite() {
     .map((d) => {
       const book = json(join(ROOT, "content/books", d.name, "book.json"));
       if (book.code !== d.name) problems.push(`content/books/${d.name}/book.json: "code" must be "${d.name}"`);
-      if (!/^[a-z][a-z0-9-]*$/.test(d.name) || ["a", "library", "help", "about", "offline"].includes(d.name))
+      if (!/^[a-z][a-z0-9-]*$/.test(d.name) || ["a", "library", "help", "about", "copyright", "offline"].includes(d.name))
         problems.push(`content/books/${d.name}: a book code uses small letters and numbers, and must not be a page name`);
       book.path = `/${book.code}/`;
       book.dir = `content/lessons/${book.code}`;

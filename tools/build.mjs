@@ -54,12 +54,12 @@ const S = {
 };
 setWordmark(read("src/static/wordmark.txt").trim());
 
-const pages = [P.homePage(S), P.libraryPage(S), P.helpPage(S), P.aboutPage(S), P.notFoundPage(S), P.offlinePage(S), ...site.books.flatMap((b) => [P.bookPage(S, b), ...b.chapters.map((c) => P.chapterPage(S, c)), ...b.lessons.map((L) => lessonPage(S, L))])];
+const pages = [P.homePage(S), P.libraryPage(S), P.helpPage(S), P.aboutPage(S), P.copyrightPage(S), P.notFoundPage(S), P.offlinePage(S), ...site.books.flatMap((b) => [P.bookPage(S, b), ...b.chapters.map((c) => P.chapterPage(S, c)), ...b.lessons.map((L) => lessonPage(S, L))])];
 for (const p of pages) put(p.path.endsWith("/") ? p.path.slice(1) + "index.html" : p.path.slice(1), String(layout(S, p)).replace(/>\s*\n\s*</g, "><").replace(/\n\s+/g, "\n"));
 
 for (const f of ["icon-192.png", "icon-512.png", "apple-touch-icon.png", "favicon.svg", "favicon.ico"]) copyFileSync(join(ROOT, "src/static", f), join(DIST, f));
 put("manifest.webmanifest", JSON.stringify({ name: "Insight videos and transcripts", short_name: site.config.name, start_url: u("/"), scope: u("/"), display: "minimal-ui", background_color: "#11323E", theme_color: "#11323E", icons: [192, 512].map((s) => ({ src: u(`/icon-${s}.png`), sizes: `${s}x${s}`, type: "image/png", purpose: "any" })) }));
-put("robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${S.abs("/sitemap.xml")}\n`);
+put("robots.txt", `# ${S.config.publisher}: all rights reserved. Using this content to train AI is not allowed.\n${["GPTBot", "CCBot", "Google-Extended", "ClaudeBot", "anthropic-ai", "Applebot-Extended", "Bytespider", "Meta-ExternalAgent", "Amazonbot", "cohere-ai"].map((b) => `User-agent: ${b}`).join("\n")}\nDisallow: /\n\nUser-agent: *\nAllow: /\n\nSitemap: ${S.abs("/sitemap.xml")}\n`);
 put("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.filter((p) => !p.robots).map((p) => `<url><loc>${esc(S.abs(p.path))}</loc></url>`).join("\n")}\n</urlset>\n`);
 put(".nojekyll", "");
 const core = ["text-400.woff2", "text-700.woff2", "display-800.woff2", "core.js", "lesson.js", "library.js", "missing.js"].map(asset);

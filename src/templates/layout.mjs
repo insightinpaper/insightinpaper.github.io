@@ -16,6 +16,7 @@ export function layout(S, page) {
 <title>${full}</title>
 <meta name="description" content="${page.description}">
 ${page.robots ? html`<meta name="robots" content="${page.robots}">` : html`<link rel="canonical" href="${S.abs(page.path)}">`}
+<meta name="copyright" content="© ${S.year} ${config.publisher}. All rights reserved.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="${page.book?.theme.deep || "#11323E"}">
 <meta property="og:site_name" content="${config.name}">
@@ -58,9 +59,9 @@ ${data ? raw(`<script type="application/ld+json">${data}</script>`) : ""}
       <li><a href="${S.u("/library/")}">All videos and search</a></li>
       <li><a href="${S.u("/help/")}">How to use it</a></li>
       <li><a href="${S.u("/about/")}">About, credits and privacy</a></li>
+      <li><a href="${S.u("/copyright/")}">Copyright notice</a></li>
       <li><a href="${config.youtubeChannel}" rel="noopener">${config.youtubeChannelName} on YouTube</a></li></ul></nav>
-    <p class="small">${page.book ? page.book.source : "The recordings and transcripts come from the Oxford EAP course books (Oxford University Press). The voices in the films are AI-generated and the characters are animated."} The Insight books are independent study books. They are not published or approved by Oxford University Press.</p>
-    <p class="small">New text © ${S.year} Monika Rani.</p>
+    <p class="rights"><b>© ${S.year} ${config.publisher}. All rights reserved.</b> No part of this website or its films may be copied, downloaded, recorded, translated, adapted, uploaded again or sold, in any form, without written permission from ${config.publisher}. <a href="${S.u("/copyright/")}">Read the copyright notice</a></p>
   </div>
 </footer>
 <div class="toast" role="status" aria-live="polite"></div>

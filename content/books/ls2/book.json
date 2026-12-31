@@ -8,7 +8,6 @@
   "author": "Monika Rani",
   "edition": "First edition",
   "blurb": "Lectures, a debate and student discussions about networks, crime and progress.",
-  "source": "The recordings and transcripts come from Oxford EAP Intermediate/B1+ (Oxford University Press). The films were made for this book. The voices in them are AI-generated and the characters are animated.",
   "theme": { "deep": "#11323E", "mid": "#1F4E5C", "soft": "#D5E5E8", "accent": "#EDAA25" },
   "chapters": [
     { "number": 1, "title": "Networks", "intro": "How the web grew, what the cloud is, and how three students build a study network of their own." },

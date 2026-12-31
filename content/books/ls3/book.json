@@ -8,7 +8,6 @@
   "author": "Monika Rani",
   "edition": "First edition",
   "blurb": "Lectures, a seminar and a poster presentation about behaviour, sustainability and information.",
-  "source": "The recordings and transcripts come from Oxford EAP Advanced/C1 (Oxford University Press). The films were made for this book. The voices in them are AI-generated and the characters are animated.",
   "theme": { "deep": "#5E1F1B", "mid": "#8A3527", "soft": "#F3DDD3", "accent": "#EDAA25" },
   "chapters": [
     { "number": 1, "title": "Behaviour", "intro": "What does it mean to learn something, and how can you make the most of university?" },

@@ -109,4 +109,6 @@ Limits of GitHub Pages: 1 GB of files and about 100 GB of traffic a month. A pag
 
 ## Rights
 
-The recordings and transcripts come from Oxford EAP (Oxford University Press). The Insight books are independent study books. They are not published or approved by Oxford University Press. Keep the written permission for the films and the transcripts together with this project. The fonts are under the SIL Open Font Licence (`src/fonts/OFL.txt`). The QR code maker in `tools/vendor` is under the MIT licence.
+© Kalyani Publishers. All rights reserved. See `COPYRIGHT.md`. The publisher's name is set once, in `site.config.json`.
+
+Keep the written permissions for the recordings and transcripts together with this project. The fonts are under the SIL Open Font Licence (`src/fonts/OFL.txt`), and the QR code maker in `tools/vendor` is under the MIT licence.

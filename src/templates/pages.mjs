@@ -86,16 +86,35 @@ export function aboutPage(S) {
   const main = html`<div class="wrap prose">
   <h2>About</h2>
   <p>This website goes with the Insight textbooks by Monika Rani. Each video in the books has its own page here, with a full transcript, key ideas, vocabulary and questions.</p>
-  <h2>Where the recordings come from</h2>
-  ${S.books.map((b) => html`<p><b>${b.title}.</b> ${b.source}</p>`)}
-  <p>The Insight books are independent study books. They are not published or approved by Oxford University Press. The speakers in the original recordings did not record the voices that you hear in the films.</p>
+  <p>The books and this website are published by ${S.config.publisher}. The voices in the films are AI-generated and the characters are animated.</p>
+  <p>Everything here is protected. Please read the <a href="${S.u("/copyright/")}">copyright notice</a>.</p>
   ${credits.length ? html`<h2>Pictures</h2><p>The films and drawings were made for this series. These films also use photographs:</p><ul>${credits.map((L) => html`<li><a href="${S.u(L.path)}">${L.book.title}, ${L.ref}</a>: ${L.credits.filter((x) => x.startsWith("Photo of")).join("; ")}.</li>`)}</ul>` : ""}
   <h2>Typefaces</h2><p>Archivo by Omnibus-Type and Alegreya Sans by Juan Pablo del Peral, both under the SIL Open Font Licence. The word “Insight” is drawn from Source Sans by Adobe, under the same licence.</p>
   <h2>Privacy</h2>
   <p>This website has no accounts, no advertisements of its own and no tracking. It does not collect your name, your number or anything else about you.</p>
   <ul><li>The videos that you mark as done, your text size and your choice of light or dark are saved only on your own device. Clear your browser data to remove them.</li><li>Nothing is loaded from YouTube until you open a film. After that, YouTube’s own <a href="https://policies.google.com/privacy" rel="noopener">privacy policy</a> applies, and YouTube may show advertisements.</li><li>The site is hosted by GitHub, which keeps technical records such as IP addresses for security.</li></ul>
   ${S.config.contactEmail ? html`<h2>Contact</h2><p>Found a mistake? Write to <a href="mailto:${S.config.contactEmail}">${S.config.contactEmail}</a>.</p>` : ""}</div>`;
-  return { path: "/about/", title: "About, credits and privacy", description: "Who makes the Insight companion website, where the recordings come from, and what happens to your data.", band, main };
+  return { path: "/about/", title: "About, credits and privacy", description: "Who makes the Insight companion website, who made the pictures and typefaces, and what happens to your data.", band, main };
+}
+
+export function copyrightPage(S) {
+  const p = S.config.publisher;
+  const band = html`<div class="wrap title"><h1>Copyright notice</h1><p class="inbook">© ${S.year} ${p}. All rights reserved.</p></div>`;
+  const main = html`<div class="wrap prose">
+  <p><b>This website, its films and the Insight books are protected by copyright, in India under the Copyright Act, 1957, and in other countries under international treaties.</b></p>
+  <h2>What is protected</h2>
+  <ul><li>The films, including the animation, characters, scenes, sound design and thumbnails.</li><li>The text: key ideas, word meanings, questions, answers and descriptions.</li><li>The design of this website and the books: layout, illustrations, covers, logo, the name Insight as it is used here, and the program code.</li><li>The selection and arrangement of the lessons.</li></ul>
+  <h2>What you must not do without written permission</h2>
+  <ul><li>Copy, download, record or save the films, or upload them anywhere else, in full or in part.</li><li>Copy the text, transcripts, pictures or design to another website, app, book, guide, set of notes, presentation or social media page.</li><li>Translate, rewrite, dub, edit or adapt any part, or make a product that imitates our films, characters, pages or design.</li><li>Sell, rent or give away any part, or use it in paid classes or coaching material.</li><li>Collect the content with software, or use it to train or test artificial intelligence.</li><li>Remove or hide the name of ${p}, the author or this notice.</li></ul>
+  <h2>What you may do</h2>
+  <ul><li>Watch the films here or on our YouTube channel, and read the pages.</li><li>Print a page for your own study.</li><li>Share the link to a page. Teachers may open the pages and play the films in class from this website or from our channel.</li></ul>
+  <h2>If someone copies our work</h2>
+  <p>${p} may ask for the copied material to be removed from websites, YouTube and app stores, and may take legal action. Under the Copyright Act, 1957, infringement can lead to an injunction, damages, a fine and imprisonment.</p>
+  <h2>Permission</h2>
+  <p>Ask ${p} in writing before you use anything. Permission is given only in writing.${S.config.contactEmail ? html` Write to <a href="mailto:${S.config.contactEmail}">${S.config.contactEmail}</a>.` : ""}</p>
+  <h2>Material from other owners</h2>
+  <p>Some recordings, transcripts, photographs and typefaces belong to other owners and are used under permission or licence. They stay the property of those owners, and the same rules apply: you may not take them from here. Photographs and typefaces are listed under <a href="${S.u("/about/")}">credits</a>.</p></div>`;
+  return { path: "/copyright/", title: "Copyright notice", description: `© ${S.year} ${p}. All rights reserved. What is protected on this website and what you may and may not do.`, band, main };
 }
 
 export function notFoundPage(S) {
