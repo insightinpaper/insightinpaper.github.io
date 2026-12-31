@@ -88,6 +88,8 @@ First time only:
 
 ### The address is the one decision you cannot change later
 
+**Now in use since 31 December 2026: `https://insightinpaper.github.io`**, from the GitHub account `insightinpaper`. Never rename or delete that account.
+
 The address is inside every printed QR code. Decide it before you print.
 
 - **Your own domain** (for example `insightbooks.in`) is the safest. You can move to another host later, and every printed code still works. It costs a small fee each year, and it must be renewed for as long as the books are in use.

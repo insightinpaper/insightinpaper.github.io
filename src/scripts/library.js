@@ -14,6 +14,9 @@
     const p = new URLSearchParams(); for (const [k, v] of f) if (v) p.set(k, v); history.replaceState(null, "", location.pathname + (String(p) ? "?" + p : ""));
     const terms = plain(q).split(/[\s,]+/).filter(Boolean).map((t) => t.replace(/^(\d+)-(\d+)$/, "$1.$2"));
     trouble = false;
+    const words = terms.filter((t) => t.length > 2 && !/^\d+\.\d*$/.test(t)), deep = words.length && words.length === terms.length, inside = Object.keys(ASSET_SPOKEN).filter((b) => !book || b === book);
+    const slow = setTimeout(() => { if (mine === turn) count.textContent = "Searching …"; }, 120);
+    if (deep) inside.forEach((b) => getSpoken(b).catch(() => {}));
     try { await getIndex(); } catch { trouble = true; }
     if (mine !== turn) return;
     let shown = 0; $(".library").classList.toggle("filtered", Boolean(String(p)));
@@ -26,10 +29,9 @@
     }
     $$(".lib-book").forEach((s) => { s.hidden = !$$(".rows > li:not([hidden])", s).length; });
     moments.hidden = true; let said = 0;
-    const words = terms.filter((t) => t.length > 2 && !/^\d+\.\d*$/.test(t));
-    if (words.length && words.length === terms.length) {
+    if (deep) {
       const found = [];
-      for (const b of Object.keys(ASSET_SPOKEN)) if (!book || b === book) {
+      for (const b of inside) {
         try { for (const [id, at, name, line] of await getSpoken(b)) { if (chapter && !id.startsWith(chapter + "-")) continue; if (only && !index?.[id]?.r) continue; const l = " " + plain(line); if (words.every((w) => l.includes(" " + w))) found.push([id, at, name, line]); } } catch { trouble = true; }
         if (mine !== turn) return;
       }
@@ -40,6 +42,7 @@
         moments.hidden = false;
       }
     }
+    clearTimeout(slow);
     none.hidden = Boolean(shown || said);
     count.textContent = `${shown} ${shown === 1 ? "video" : "videos"}${said ? ` and ${said} ${said === 1 ? "place" : "places"} in the transcripts` : ""}${trouble ? ". The full search could not load, so only titles were searched. Check your connection." : ""}`;
   }
