@@ -1,0 +1,53 @@
+[0:05.3] So, if we don’t know exactly what cloud computing is, why is everyone so interested in it?
+[0:15.2] Well, for businesses there are a number of advantages.
+[0:20.7] Firstly, cloud computing allows a computer user to have additional capacity beyond their existing capabilities.
+[0:30.8] For example, they can get access to software, to data and extra storage space on a needs basis, or when they need it.
+[0:45.1] How does that work?
+
+[0:46.9] Well, companies or individuals can get additional hard disk space by paying a fee for what they use.
+[0:56.8] Now, that fee is normally much, much lower than the cost of buying, installing, and maintaining new hardware.
+[1:06.4] So, as a result, a company can have a sophisticated IT infrastructure with minimal investment.
+[1:15.5] And this also means they don’t have to invest in expensive upgrades as well.
+
+[1:23.3] The second advantage is connected to the way that the hardware and the software are provided.
+[1:31.6] Cloud computing is basically the delivery of a service rather than a product.
+[1:38.2] So things like software, shared resources, and information are supplied to users’ computers from a centralized source, via the internet.
+[1:51.0] Think of it like electricity or gas, say, or other utilities like your water supply.
+
+[2:01.0] What I mean by this is, at the moment most traditional standalone systems rarely use more than 20 per cent of their available capacity.
+[2:14.1] So many users, especially businesses, are buying products that are much bigger than they really need.
+[2:23.8] It’s a bit like every street having their own electricity system … in other words, it’s very inefficient.
+
+[2:33.4] So, a clear advantage of cloud computing is that it offers a much more efficient use of resources.
+[2:40.9] For example, it allows different levels of use depending on how busy you are … so it’s greener, because there’s, there’s less waste of resources …
+[2:51.0] And there’s normally automatic data protection, and backup, and recovery as part of the service.
+
+[3:02.7] So, there are clear advantages and clear economic benefits associated with cloud computing, as well as benefits in terms of efficiency and security.
+[3:15.6] But there are also a number of disadvantages.
+[3:20.0] Firstly, security again.
+[3:23.3] The nature of cloud computing means that all security services are managed externally, so you’re trusting a third party, someone you don’t know, with your data, and quite possibly quite valuable data.
+[3:40.3] How secure is that?
+
+[3:42.7] For instance, cloud computing service providers, are able to control and monitor communication and data.
+[3:51.8] In other words, they can access your confidential information whenever they want, and do what they want with it.
+[4:01.3] There is something called the Cloud Security Alliance, which is an organization that promotes best practice for security assurances, but it’s not a legal code.
+[4:14.9] So the issue of security is a long way from being resolved.
+
+[4:23.1] Another disadvantage is that users can become too dependent on an external cloud service provider.
+[4:32.6] Let’s look at a couple of examples.
+[4:36.3] Firstly, there’s the obvious risk that the service provider could go out of business – cloud computing is like any other business, it faces the same economic challenges as any company.
+
+[4:51.0] Secondly, cloud computing providers can have technical problems … and that means that your data may not be accessible when you need it.
+[5:02.5] And while this can happen with any service model, in this case, with cloud computing, there’s nothing the user can do to solve the problem.
+
+[5:14.4] A third issue is cost.
+[5:17.9] You might think that this kind of service is always going to be cheaper, but it’s actually not clear whether it will save users money longer term.
+[5:29.9] Currently, there’s a lot of competition for cloud services because it’s not the normal model.
+[5:36.3] But … one scenario is that as more and more companies change to this model, they’ll become more dependent.
+
+[5:47.9] And as a result, costs are likely to go up and the fees for additional services are also going to get higher.
+[5:57.4] To put it another way, cloud models tend to make sense only when the user needs a limited range of services for a short period of time, or when their usage is minimal.
+
+[6:13.7] So, at the moment, cloud computing looks likely to become the normal model for many business users.
+[6:24.4] However, there are certain risks attached around security and reliability.
+[6:31.5] And also, depending on how the business model develops, it’s still not clear whether it makes economic sense for the majority of companies.

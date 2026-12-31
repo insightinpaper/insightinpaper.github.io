@@ -1,0 +1,77 @@
+{
+  "number": "1.4",
+  "title": "Cloud Computing, Part 2: What Is It Good For?",
+  "bookTitle": "Extract 2, second part",
+  "medium": "video",
+  "youtube": "",
+  "published": "",
+  "duration": 405,
+  "summary": "What is the cloud good for, and what can go wrong? The second part of Video 1.2 again. Listen for the example or explanation after each point.",
+  "about": "The second part of Video 1.2, played again",
+  "speakers": "the same lecturer",
+  "listenFor": "the example or explanation that follows each advantage and disadvantage",
+  "tasks": "Task 7",
+  "keyIdeas": [
+    "This is the second part of Video 1.2, played again. Listen for what comes after each point.",
+    "Every advantage and disadvantage is followed by an example or an explanation.",
+    "Phrases such as “for example”, “think of it like …” and “what I mean by this is …” tell you that support is coming.",
+    "The lecturer ends with a balanced view: the cloud is becoming normal, but questions about security and cost remain."
+  ],
+  "words": [
+    {
+      "word": "minimal investment",
+      "type": "phrase",
+      "meaning": "spending as little money as possible"
+    },
+    {
+      "word": "standalone",
+      "type": "adjective",
+      "meaning": "working by itself, without being connected to anything else"
+    },
+    {
+      "word": "inefficient",
+      "type": "adjective",
+      "meaning": "wasting time, money or energy"
+    },
+    {
+      "word": "backup",
+      "type": "noun",
+      "meaning": "an extra copy of your files, kept in case the first copy is lost"
+    },
+    {
+      "word": "go out of business",
+      "type": "phrase",
+      "meaning": "to close because the company has no money"
+    },
+    {
+      "word": "scenario",
+      "type": "noun",
+      "meaning": "one way in which things could happen in the future"
+    },
+    {
+      "word": "in the long term",
+      "type": "phrase",
+      "meaning": "over a long period of time"
+    }
+  ],
+  "questions": [
+    {
+      "q": "How does the lecturer explain that the cloud is a service and not a product?",
+      "a": "She compares it with electricity, gas and water. You do not own the power station. You pay for what you use."
+    },
+    {
+      "q": "Why could the user be in trouble if the provider has technical problems?",
+      "a": "The data may not be available when it is needed, and the user can do nothing to solve the problem."
+    },
+    {
+      "q": "When does the cloud make the most sense, according to the lecturer?",
+      "a": "When the user needs a limited range of services for a short time, or uses them very little."
+    }
+  ],
+  "keywords": [
+    "cloud computing",
+    "listening practice",
+    "academic english"
+  ],
+  "sameWordsAs": "1-2"
+}

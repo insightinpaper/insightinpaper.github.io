@@ -1,0 +1,90 @@
+{
+  "number": "1.1",
+  "title": "Who Made the World Wide Web? The Story Behind the Cloud",
+  "bookTitle": "The development of cloud computing (Extract 1)",
+  "medium": "video",
+  "youtube": "Bg7GNLJ9H4Q",
+  "published": "2026-12-31",
+  "duration": 170,
+  "summary": "In 1990, two people wrote a short proposal for a “web” of linked pages. By 2009 there were 230 million websites. This paper film follows the thread from that proposal to the cloud.",
+  "about": "The first part of a university lecture on cloud computing",
+  "speakers": "one lecturer",
+  "listenFor": "how the web began, and how it grew to the size of a “cloud”",
+  "tasks": "Task 3, step 4",
+  "keyIdeas": [
+    "The internet began with the American military. The World Wide Web is much more recent.",
+    "In 1990, Tim Berners-Lee and Robert Cailliau wrote a proposal for a “web of nodes” that people could browse whenever they wanted.",
+    "The web grew the way a food chain grows in nature: link by link, with no one planning all of it.",
+    "By 2009 there were 230 million websites, and about six million new ones every month. That is why it could be called “the size of a cloud”."
+  ],
+  "words": [
+    {
+      "word": "cloud computing",
+      "type": "noun",
+      "meaning": "using programs, storage and other computer services over the internet, instead of keeping them on your own computer"
+    },
+    {
+      "word": "hypertext",
+      "type": "noun",
+      "meaning": "text with links that take you from one page to another"
+    },
+    {
+      "word": "node",
+      "type": "noun",
+      "meaning": "a point where lines or connections meet in a network"
+    },
+    {
+      "word": "browse at will",
+      "type": "phrase",
+      "meaning": "to look around whenever and wherever you like"
+    },
+    {
+      "word": "proposal",
+      "type": "noun",
+      "meaning": "a written plan that you offer to other people so that they can agree to it"
+    },
+    {
+      "word": "phenomenon",
+      "type": "noun",
+      "meaning": "something that happens or exists, and that people notice"
+    },
+    {
+      "word": "evolve",
+      "type": "verb",
+      "meaning": "to change and grow slowly, step by step"
+    },
+    {
+      "word": "collaborator",
+      "type": "noun",
+      "meaning": "a person who works with others on the same project"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Who wrote the document “World Wide Web: A Proposal”, and when?",
+      "a": "Tim Berners-Lee and his colleague Robert Cailliau wrote it in 1990."
+    },
+    {
+      "q": "What does the lecturer compare the growth of the web to?",
+      "a": "A food chain in the natural world."
+    },
+    {
+      "q": "How many websites were there by 2009?",
+      "a": "230 million, with an average of six million new ones every month."
+    }
+  ],
+  "keywords": [
+    "world wide web",
+    "history of the internet",
+    "tim berners-lee",
+    "robert cailliau",
+    "cloud computing",
+    "hypertext",
+    "internet explained"
+  ],
+  "credits": [
+    "Photo of Tim Berners-Lee: Web Summit, CC BY 2.0 (creativecommons.org/licenses/by/2.0)",
+    "Photo of Robert Cailliau: RobertCailliau, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0)",
+    "Photos from Wikimedia Commons, cropped and turned into paper prints."
+  ]
+}

@@ -1,0 +1,33 @@
+## The big idea
+
+[0:05.1] So we’re going to be talking about the development of cloud computing, which the Wall Street Journal has argued is just about the biggest creator of wealth in history.
+[0:18.5] But not everyone thinks cloud computing is a good thing, and we’ll look at some of the arguments for and against it in a minute.
+
+[0:28.8] Um... but, to put the development of the cloud into some kind of context, it’s useful to look at some of the early ideas behind the development of the internet itself.
+
+## Where the internet came from
+
+[0:43.6] As I’m sure you know, the internet has its origins in the American military, but the world wide web as we know it today is a much more recent phenomenon.
+[0:57.7] There was a document called ‘World Wide Web: A Proposal’ which was written in 1990, by the British computer scientist Tim Berners-Lee and his colleague Robert Cailliau.
+
+## What is hypertext?
+
+[1:10.8] And this document states that, ‘Hypertext … is a way to link and access information of various kinds as a web of nodes in which the user can browse at will’.
+[1:27.2] In other words, the web is a variety of connection points, a network, that people can browse whenever they want.
+
+## A web like a food chain
+
+[1:39.4] Now, the authors claimed in this document that a relatively small number of links was enough to get from A to B, from anywhere to anywhere.
+
+[1:52.6] So, essentially, the web has evolved in the same way as … well, for example, a food chain might develop in the natural world.
+
+## It goes global
+
+[2:04.1] Now, after a brief posting to a newsgroup in August 1991, it went global very, very quickly.
+[2:14.5] In an article about the web, Tim Berners-Lee wrote ‘collaborators welcome’.
+
+[2:20.5] And now, so many people took up that invitation, that by 2009 there were 230 million websites and an average of six million new ones being added every month.
+
+## The size of a cloud
+
+[2:36.5] So even looking at it from a different way, looking at the internet in a different way, it could be argued that it had already become the size of a cloud at that point.

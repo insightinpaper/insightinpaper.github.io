@@ -1,0 +1,18 @@
+{
+  "code": "ls2",
+  "order": 1,
+  "series": "Insight",
+  "title": "Language Skills II",
+  "level": "Semester IV",
+  "course": "Ability Enhancement Course",
+  "author": "Monika Rani",
+  "edition": "First edition",
+  "blurb": "Lectures, a debate and student discussions about networks, crime and progress.",
+  "source": "The recordings and transcripts come from Oxford EAP Intermediate/B1+ (Oxford University Press). The films were made for this book. The voices in them are AI-generated and the characters are animated.",
+  "theme": { "deep": "#11323E", "mid": "#1F4E5C", "soft": "#D5E5E8", "accent": "#EDAA25" },
+  "chapters": [
+    { "number": 1, "title": "Networks", "intro": "How the web grew, what the cloud is, and how three students build a study network of their own." },
+    { "number": 2, "title": "Crime", "intro": "A debate about video games and crime, and a hard choice in a first job." },
+    { "number": 3, "title": "Progress", "intro": "Hot cities, healthy bodies and rich countries: does progress always make life better?" }
+  ]
+}

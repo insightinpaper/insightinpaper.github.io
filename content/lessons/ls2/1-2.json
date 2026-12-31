@@ -1,0 +1,95 @@
+{
+  "number": "1.2",
+  "title": "What Is Cloud Computing, Really? The Good and the Risky",
+  "bookTitle": "Cloud computing: for and against (Extract 2)",
+  "medium": "video",
+  "youtube": "Y1uR2gHOkcE",
+  "published": "2026-12-31",
+  "duration": 494,
+  "summary": "Everyone uses the cloud. Almost nobody agrees on what it is. Here is what it does well, what can go wrong, and who is holding your data.",
+  "about": "The second part of the same lecture",
+  "speakers": "the same lecturer",
+  "listenFor": "what cloud computing is, and its good and bad sides",
+  "tasks": "Task 4",
+  "keyIdeas": [
+    "Nobody has an exact definition of the cloud. It covers everything the web does, so the word has to be vague.",
+    "Cloud computing sells a service, not a product. You pay for what you use, as you do with electricity.",
+    "The advantages: extra capacity when you need it, lower cost at the start, and less waste.",
+    "The risks: other people hold your data, you depend on one company, and the fees may rise later."
+  ],
+  "words": [
+    {
+      "word": "vagueness",
+      "type": "noun",
+      "meaning": "the quality of not being clear or exact"
+    },
+    {
+      "word": "capacity",
+      "type": "noun",
+      "meaning": "the amount that something can hold or do"
+    },
+    {
+      "word": "on a needs basis",
+      "type": "phrase",
+      "meaning": "only when you need it"
+    },
+    {
+      "word": "IT infrastructure",
+      "type": "noun",
+      "meaning": "all the computers, programs and networks that an organisation needs in order to work"
+    },
+    {
+      "word": "utility",
+      "type": "noun",
+      "meaning": "a basic service such as water, gas or electricity"
+    },
+    {
+      "word": "third party",
+      "type": "noun",
+      "meaning": "a person or company outside the two sides that are directly involved"
+    },
+    {
+      "word": "confidential",
+      "type": "adjective",
+      "meaning": "private; meant to be kept secret"
+    },
+    {
+      "word": "dependent on",
+      "type": "adjective",
+      "meaning": "needing someone or something, and unable to manage without them"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why does William Gibson think the word “cloud” is useful?",
+      "a": "Because it is vague. Nobody can say exactly what the cloud is, and an exact definition would be impossible."
+    },
+    {
+      "q": "Which everyday services does the lecturer compare the cloud to?",
+      "a": "Electricity, gas and the water supply. You use what you need and pay for that."
+    },
+    {
+      "q": "Name the three disadvantages.",
+      "a": "Security, because a third party looks after your data; too much dependence on the provider; and cost, because fees may go up in the long term."
+    },
+    {
+      "q": "Is the lecturer for or against cloud computing?",
+      "a": "She does not take one side. She says it looks likely to become the normal model, but it has risks."
+    }
+  ],
+  "keywords": [
+    "cloud computing",
+    "what is the cloud",
+    "cloud security",
+    "cloud computing explained",
+    "data privacy",
+    "cloud advantages and disadvantages"
+  ],
+  "credits": [
+    "Photo of Tim Berners-Lee: Web Summit, CC BY 2.0 (creativecommons.org/licenses/by/2.0)",
+    "Photo of Robert Cailliau: RobertCailliau, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0)",
+    "Photo of William Gibson: Gonzo Bonzo, CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0)",
+    "Photo of Larry Ellison: Oracle Corporate Communications, CC BY 2.0 (creativecommons.org/licenses/by/2.0)",
+    "Photos from Wikimedia Commons, cropped and turned into paper prints."
+  ]
+}

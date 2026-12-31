@@ -1,0 +1,12 @@
+{
+  "name": "Insight",
+  "tagline": "The videos and transcripts for the Insight textbooks",
+  "description": "Every video in the Insight Language Skills textbooks, with a full transcript, key ideas, vocabulary and questions.",
+  "url": "https://insightinpaper.github.io",
+  "language": "en-IN",
+  "locale": "en_IN",
+  "youtubeChannel": "https://www.youtube.com/@insightinpaper",
+  "youtubeChannelName": "Insight in Paper",
+  "contactEmail": "",
+  "featured": ["ls2/3-2", "ls3/1-2", "ls2/3-1", "ls2/2-1", "ls2/1-1", "ls2/3-3"]
+}

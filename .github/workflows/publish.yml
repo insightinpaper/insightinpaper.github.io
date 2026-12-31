@@ -1,0 +1,36 @@
+# Builds, checks and publishes the website every time something is pushed to "main".
+# If a check fails, nothing is published and the old website stays online.
+name: Publish the website
+on:
+  push: { branches: [main] }
+  workflow_dispatch:
+permissions: { contents: read, pages: write, id-token: write }
+concurrency: { group: pages, cancel-in-progress: false }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24 }
+      - id: pages
+        uses: actions/configure-pages@v6
+      - name: Is the address in site.config.json the real address?
+        env: { LIVE: "${{ steps.pages.outputs.base_url }}" }
+        run: |
+          node -e '
+            const want = require("./site.config.json").url.replace(/\/$/, ""), live = process.env.LIVE.replace(/^http:/, "https:").replace(/\/$/, "");
+            if (want !== live) { console.error(`site.config.json says ${want}, but GitHub publishes at ${live}. Make them the same.`); process.exit(1); }'
+      - run: node tools/build.mjs
+      - run: node tools/check.mjs
+      - uses: actions/upload-pages-artifact@v5
+        with: { path: dist, include-hidden-files: true }
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: { name: github-pages, url: "${{ steps.go.outputs.page_url }}" }
+    steps:
+      - id: go
+        uses: actions/deploy-pages@v5

@@ -1,0 +1,27 @@
+{
+  "name": "insight-companion",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Companion website for the Insight textbooks: every video with its transcript.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "check": "node tools/check.mjs",
+    "test": "node tools/build.mjs && node tools/check.mjs",
+    "serve": "node tools/serve.mjs",
+    "video": "node tools/set-video.mjs",
+    "new": "node tools/new-lesson.mjs",
+    "images": "node tools/images.mjs",
+    "qr": "node tools/qr.mjs",
+    "approve": "node tools/approve.mjs",
+    "test:browser": "node test/browser.mjs"
+  },
+  "optionalDependencies": {
+    "axe-core": "^4.10.0",
+    "puppeteer-core": "^24.0.0",
+    "sharp": "^0.34.0"
+  }
+}

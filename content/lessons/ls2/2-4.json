@@ -1,0 +1,63 @@
+{
+  "number": "2.4",
+  "title": "Strong or Weak? How to Judge an Argument",
+  "bookTitle": "Eight short clips from the debate",
+  "medium": "video",
+  "youtube": "",
+  "published": "",
+  "duration": 109,
+  "summary": "Eight short clips from the debate on video games. How sure is each speaker? Listen for the words that make a message stronger or softer.",
+  "about": "Short clips from Video 2.2 and Video 2.3",
+  "speakers": "Suzanna (Clips 1 to 6) and Michael (Clips 7 and 8)",
+  "listenFor": "the words that make each message stronger or softer",
+  "tasks": "Task 5",
+  "keyIdeas": [
+    "Speakers can make a message stronger (maximizing) or softer (minimizing).",
+    "Strong words: “clearly”, “certainly”, “a complete waste of time”, “you must provide real evidence”.",
+    "Careful words: “may”, “can”, “suggests”, “it would seem that”, “there is some evidence”.",
+    "Careful words are not weak. They show that a speaker knows the limits of the evidence."
+  ],
+  "words": [
+    {
+      "word": "maximizing language",
+      "type": "noun",
+      "meaning": "words that make a message sound stronger or more certain"
+    },
+    {
+      "word": "minimizing language",
+      "type": "noun",
+      "meaning": "words that make a message sound softer or less certain"
+    },
+    {
+      "word": "admittedly",
+      "type": "adverb",
+      "meaning": "used when you agree that something is true, even though it does not help your argument"
+    },
+    {
+      "word": "claim",
+      "type": "noun",
+      "meaning": "a statement that something is true, when others may not agree"
+    },
+    {
+      "word": "at the extreme end",
+      "type": "phrase",
+      "meaning": "in the most serious cases"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Is “it would seem that there is some evidence to suggest” strong or careful?",
+      "a": "Very careful. “Would seem”, “some” and “suggest” all make the message softer."
+    },
+    {
+      "q": "Which clip has the strongest language from Suzanna?",
+      "a": "Clip 4: “game-playing is clearly unproductive” and “a complete waste of time”."
+    }
+  ],
+  "keywords": [
+    "argument",
+    "critical thinking",
+    "listening practice"
+  ],
+  "sameWordsAs": "2-2"
+}
